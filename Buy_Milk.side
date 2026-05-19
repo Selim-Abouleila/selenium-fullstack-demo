@@ -1,0 +1,76 @@
+{
+  "id": "c862a066-d40a-4f1a-99a9-5500bb260cbb",
+  "version": "2.0",
+  "name": "Selenium Test",
+  "url": "http://127.0.0.1:5000",
+  "tests": [{
+    "id": "246a5c55-0283-476f-88e2-2686ef5d39f4",
+    "name": "Add Milk",
+    "commands": [{
+      "id": "453e197d-81b9-433c-82e2-6a21df67b87a",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dc23d05b-43e7-44fc-9f62-6398290de8c8",
+      "comment": "",
+      "command": "click",
+      "target": "id=todo-input",
+      "targets": [
+        ["id=todo-input", "id"],
+        ["name=title", "name"],
+        ["css=#todo-input", "css:finder"],
+        ["xpath=//input[@id='todo-input']", "xpath:attributes"],
+        ["xpath=//form[@id='todo-form']/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d671386b-1f2c-4ac1-a578-25ec4dfddaad",
+      "comment": "",
+      "command": "type",
+      "target": "id=todo-input",
+      "targets": [
+        ["id=todo-input", "id"],
+        ["name=title", "name"],
+        ["css=#todo-input", "css:finder"],
+        ["xpath=//input[@id='todo-input']", "xpath:attributes"],
+        ["xpath=//form[@id='todo-form']/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Buy Milk"
+    }, {
+      "id": "a1e34864-6d15-4b3f-b2a4-0046c3b85a02",
+      "comment": "",
+      "command": "click",
+      "target": "css=button",
+      "targets": [
+        ["css=button", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//form[@id='todo-form']/div/button", "xpath:idRelative"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Add')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1047780-2de2-4c11-9a14-18e0a7c76c6b",
+      "comment": "",
+      "command": "assertText",
+      "target": "css=[data-testid=\"todo-title\"]",
+      "targets": [],
+      "value": "Buy Milk"
+    }]
+  }],
+  "suites": [{
+    "id": "066323ae-e0e7-44e4-980e-dda476583360",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["246a5c55-0283-476f-88e2-2686ef5d39f4"]
+  }],
+  "urls": ["http://127.0.0.1:5000/"],
+  "plugins": []
+}

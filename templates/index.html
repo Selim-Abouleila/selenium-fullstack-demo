@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"> 
+<head> 
+<meta charset="utf-8" /> 
+<meta name="viewport" content="width=device-width, initial-scale=1" /> 
+<title>Todo App</title> 
+<link rel="stylesheet" href="/static/styles.css" /> 
+</head> 
+<body> 
+<main class="page"> 
+<section class="card"> 
+<h1 data-testid="page-title">Todo App</h1> 
+<form id="todo-form" data-testid="todo-form"> 
+<label for="todo-input">New todo</label> 
+<div class="input-row"> 
+<input 
+id="todo-input" 
+data-testid="todo-input" 
+name="title" 
+type="text" 
+autocomplete="off" 
+placeholder="Example: Buy milk" 
+            /> 
+<button data-testid="add-todo" type="submit">Add</button> 
+</div> 
+</form> 
+<p 
+id="error-message" 
+data-testid="error-message" 
+class="error" 
+role="alert" 
+        ></p> 
+<p id="empty-message" data-testid="empty-message" class="muted"> 
+          No todos yet. 
+</p> 
+<ul id="todo-list" data-testid="todo-list" class="todo-list"></ul> 
+</section> 
+</main> 
+<script src="/static/app.js"></script> 
+</body>
+</html>
